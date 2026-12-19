@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env*
+.streamlit/
+*.log
+private-research/
+data/
+runs/
+checkpoints/
+*.safetensors
+*.zip
