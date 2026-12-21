@@ -6,6 +6,18 @@
 
 [中文](#zh) · [English](#en) · [安装 / Setup](#setup) · [数据 / Data](#data)
 
+## [在线体验 / Open demo](https://samipiippo850-coder.github.io/Lean-Factory/)
+
+<a href="https://samipiippo850-coder.github.io/Lean-Factory/"><img src="examples/demo-qr.png" alt="扫码体验 Lean Factory / Scan to open Lean Factory" width="225" height="225"></a>
+
+扫码或点击上方链接，直接在浏览器中查看证明路径、错误恢复与奖励试算。无需安装 Lean 或登录。也可以打开 [Qwen 与本地策略的实录](https://samipiippo850-coder.github.io/Lean-Factory/replay.html)。
+
+Scan or click to explore proof paths, recovery and rewards in your browser. No Lean installation or account required. [View recorded Qwen and local runs](https://samipiippo850-coder.github.io/Lean-Factory/replay.html).
+
+在线教学版仅回放已验证的例题。验证新题或调用 Qwen 请使用下方本地版。
+
+The hosted demo replays verified examples. Use the local setup below for new proofs or live Qwen inference.
+
 ![Lean Factory v2.5 — Qwen and two local agents proving multiplication commutativity](examples/live.png)
 
 <a id="zh"></a>
