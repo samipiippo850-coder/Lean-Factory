@@ -9,3 +9,7 @@ runs/
 checkpoints/
 *.safetensors
 *.zip
+
+.tools/
+*.toml.local
+assemble_local.py
